@@ -49,9 +49,9 @@ Deleting the negative results just means the next person rediscovers them.
 
 **Code, benchmarks, figures, full test suite:** https://github.com/NagaYu/quorum
 
-Apache-2.0. Feedback and disagreement welcome — especially on the nesting correction.
+Feedback and disagreement welcome — especially on the nesting correction.
 
-#LLMEvaluation #ExperimentalDesign #Statistics #MLOps #OpenSource #HuggingFace
+#LLMEvaluation #ExperimentalDesign #Statistics #MLOps #HuggingFace
 
 ---
 

@@ -91,7 +91,7 @@ And a covariate centred on the wrong constant gave me a 100% false-positive rate
 ```
 Deleting the negative results just means the next person rediscovers them.
 
-Code, benchmarks, figures, full test suite (Apache-2.0):
+Code, benchmarks, figures, full test suite:
 https://github.com/NagaYu/quorum
 
 Disagreement welcome, especially on the nesting correction.
