@@ -6,7 +6,6 @@ colorTo: blue
 sdk: static
 app_file: index.html
 pinned: false
-license: apache-2.0
 tags:
   - llm-evaluation
   - sequential-testing
@@ -240,6 +239,14 @@ SPEC.md            the authoritative math and interface contract
   author = {Nagao, Yuta},
   year   = {2026},
   url    = {https://github.com/NagaYu/quorum},
-  note   = {Research prototype. Apache-2.0.}
+  note   = {Research prototype.}
 }
 ```
+
+## License
+
+Proprietary — Copyright (c) 2026 Yuta Nagao, all rights reserved.
+This repository is public for evaluation only; no licence to use, copy,
+modify, or distribute is granted. The project is available for
+acquisition or licensing — contact via
+https://nagayu-portfolio.nagayu.workers.dev/en
